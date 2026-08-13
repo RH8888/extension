@@ -1,25 +1,27 @@
 {
   "manifest_version": 3,
-  "name": "Biomaze Referer",
-  "version": "0.1.0",
-  "description": "Automatically sets the Referer header for stream.biomaze.ir requests.",
+  "name": "Stream Referer",
+  "version": "0.2.0",
+  "description": "Automatically sets the Referer header for supported streaming providers.",
   "permissions": [
     "declarativeNetRequest"
   ],
   "host_permissions": [
-    "https://stream.biomaze.ir/*"
+    "https://stream.biomaze.ir/*",
+    "https://stream.alphaschool.ir/*",
+    "https://stream.titanmates.com/*"
   ],
   "declarative_net_request": {
     "rule_resources": [
       {
-        "id": "biomaze_referer",
+        "id": "stream_referer",
         "enabled": true,
         "path": "rules.json"
       }
     ]
   },
   "action": {
-    "default_title": "Biomaze Referer",
+    "default_title": "Stream Referer",
     "default_popup": "popup.html"
   }
 }

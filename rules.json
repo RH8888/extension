@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        {
+          "header": "Referer",
+          "operation": "set",
+          "value": "https://stream.biomaze.ir"
+        }
+      ]
+    },
+    "condition": {
+      "urlFilter": "|https://stream.biomaze.ir/",
+      "requestDomains": [
+        "stream.biomaze.ir"
+      ],
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame",
+        "xmlhttprequest",
+        "media",
+        "other"
+      ]
+    }
+  }
+]

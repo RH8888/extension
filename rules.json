@@ -25,5 +25,59 @@
         "other"
       ]
     }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        {
+          "header": "Referer",
+          "operation": "set",
+          "value": "https://stream.alphaschool.ir"
+        }
+      ]
+    },
+    "condition": {
+      "urlFilter": "|https://stream.alphaschool.ir/",
+      "requestDomains": [
+        "stream.alphaschool.ir"
+      ],
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame",
+        "xmlhttprequest",
+        "media",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        {
+          "header": "Referer",
+          "operation": "set",
+          "value": "https://stream.titanmates.com"
+        }
+      ]
+    },
+    "condition": {
+      "urlFilter": "|https://stream.titanmates.com/",
+      "requestDomains": [
+        "stream.titanmates.com"
+      ],
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame",
+        "xmlhttprequest",
+        "media",
+        "other"
+      ]
+    }
   }
 ]

@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Biomaze Referer",
+  "version": "0.1.0",
+  "description": "Automatically sets the Referer header for stream.biomaze.ir requests.",
+  "permissions": [
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "https://stream.biomaze.ir/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "biomaze_referer",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "action": {
+    "default_title": "Biomaze Referer",
+    "default_popup": "popup.html"
+  }
+}
